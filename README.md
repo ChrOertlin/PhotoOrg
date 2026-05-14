@@ -11,7 +11,7 @@ This solves my need to structure pictures taken on a trip by date which often is
 CLI
 
 Given a target directory get all .NEF files
-Per photo extract the Exif metadata capture date field
+Per photo extract the Exif metadata create date field
 Check if a directory with the capture date yy/mm/dd exists in the target directory
 If it exists move the photo there, if not create the directory first
 
