@@ -1,4 +1,4 @@
-package pio
+package fileio
 
 import (
 	"os"
